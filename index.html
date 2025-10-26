@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>JAVASCRIPT QUIZ</title>
+</head>
+<body>
+     <script>
+          const questions = [
+               {
+                    question: "1. What flower is often considered the traditional symbol of love?",
+                    answer: "rose",
+               },
+               {
+                    question: "2. What part of a product life cycle focuses on maximizing profit while facing increased competition?",
+                    answer: "Maturity",
+               },
+               {
+                    question: "3. Vanilla flavoring comes from the fruit of a species of which flowering plant?",
+                    answer: "Orchid",
+               },
+               {
+                    question: "4. How many petals does a common lily typically have?",
+                    answer: "six",
+               },
+               {
+                    question: "5. Tulips were once more valuable than gold in the 17th century Holland. True or False?",
+                    answer: "True",
+               },
+               {
+                    question: "6. What is the common name for the blue flower myosotis,also known as mouse ear?",
+                    answer: "Forget me not",
+               },
+          ];
+
+          let score = 0;
+          let userInput;
+
+          //The 'For' Loop to go to the next questions
+          for (let i = 0; i< questions.length; i++) {
+          userInput = prompt(questions[i].question);
+
+          if(
+                userInput &&
+                userInput.toLowerCase() === questions[i].answer.toLowerCase()
+          ) {
+               alert("Correct");
+               score++;
+          } else {
+               alert("Wrong answer");
+          }
+          }
+
+          //To show the score
+          alert ("You got" + score + "out of" + questions.length + "correct");
+
+          console.log("You got" + score + "out of" + questions.length + "correct");
+
+          //Replay Prompt 
+          replay = confirm("Want to play again?");
+
+          if (replay) {
+               console.log("Restarting...");
+          }
+          while (replay);
+          {
+               console.log("See you next time");
+          }
+       </script>
+</body>
+</html>
